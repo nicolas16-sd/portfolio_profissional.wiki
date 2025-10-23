@@ -1,6 +1,6 @@
 # Objetivo Geral
 
-Desenvolver um portfólio profissional hospedado no GitHub, que permita divulgar os principais projetos, tecnologias dominadas e informações pessoais de forma organizada e acessível online.
+Desenvolver um portfólio profissional e uma página web profissional hospedado no GitHub, que permita divulgar os principais projetos, tecnologias dominadas e informações pessoais de forma organizada e acessível online.
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -35,6 +35,22 @@ API simulando trocas de mensagens entre usuários.
 ### 💬 Calculadora de Juros
 Programa desenvolvido em Node.JS para calcular os juros de um produto informado pelo usuário
 🔗  Repositório - https://github.com/nicolas16-sd/calculo_juros.git
+
+---
+
+## 📝 Principais entregas 
+
+| ENTREGA                       | DESCRIÇÃO                     | DATA       |
+|-------------------------------|-------------------------------|------------|
+| Estrutura HTML básica         | Layout inicial da página      | 23/10/2025 |
+| Estilo do CSS                 | Design definido               | 27/10/2025 |
+| Publicação no GitHub Pages    | Site online                   | 27/10/2025 |
+
+---
+
+## ❌ Riscos 
+
+- Falta de tempo para implementação completa
 
 ---
 
