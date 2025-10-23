@@ -24,10 +24,12 @@ Desenvolver um portfólio profissional e uma página web profissional hospedado 
 ## Riscos 
 
 - Falta de tempo para implementação completa
+- Perda de código por falta de commits frequentes
+- Dificuldade em CSS
 
 ---
 
 ## Fluxo de caixa do projeto
 
 Custo de desenvolvimento (4 horas x R$17,00/hora)
-Total - R$68,00
+Total estimado do projeto - R$68,00
