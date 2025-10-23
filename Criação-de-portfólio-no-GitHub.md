@@ -4,41 +4,14 @@ Desenvolver um portfólio profissional e uma página web profissional hospedado 
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
-# Portfólio - Nicolas Durão
+## Equipe do projeto
 
-## 👨‍💻 Sobre mim
-Sou estudante de Desenvolvimento de Sistemas no SENAI Jandira e tenho interesse em programação web, APIs e banco de dados.
-
+| VERSÃO | DATA       | AUTOR              | NOTA DA REVISÃO           |
+|--------|------------|--------------------|---------------------------|
+| 1.0    | 23/10/2025 | Nicolas dos Santos | Criação da TAP do Projeto |
 ---
 
-## 🎓 Formação
-- Técnico em Análise e Desenvolvimento de Sistemas – SENAI (2025/2026)
-- Introdução a Análise de Dados - Fundação Bradesco (2025)
-- Fundamentos de TI: Hardware e Software - Fundação Bradesco (2022)
-
----
-
-## 🧰 Tecnologias
-HTML | CSS | JavaScript | Java | Node.js | Express | MySQL | Git | GitHub
-
----
-
-## 💼 Projetos em Destaque
-### 💬 API Estados do Brasil
-API desenvolvida para retornar dados sobre os estados do Brasil
-🔗 Repositório - https://github.com/nicolas16-sd/API-EstadosDoBrasil.git
-
-### 💬 API WhatsApp
-API simulando trocas de mensagens entre usuários.
-🔗 Repositório - https://github.com/nicolas16-sd/API-Whatsapp.git
-
-### 💬 Calculadora de Juros
-Programa desenvolvido em Node.JS para calcular os juros de um produto informado pelo usuário
-🔗  Repositório - https://github.com/nicolas16-sd/calculo_juros.git
-
----
-
-## 📝 Principais entregas 
+## Principais entregas 
 
 | ENTREGA                       | DESCRIÇÃO                     | DATA       |
 |-------------------------------|-------------------------------|------------|
@@ -48,13 +21,13 @@ Programa desenvolvido em Node.JS para calcular os juros de um produto informado 
 
 ---
 
-## ❌ Riscos 
+## Riscos 
 
 - Falta de tempo para implementação completa
 
 ---
 
-## 📫 Contato
-- **Email:** nicolas.dsd16@gmail.com  
-- **LinkedIn:** www.linkedin.com/in/nicolas-dos-santos-durão-06ab6437b
-- **GitHub:** https://github.com/nicolas16-sd
+## Fluxo de caixa do projeto
+
+Custo de desenvolvimento (4 horas x R$17,00/hora)
+Total - R$68,00
